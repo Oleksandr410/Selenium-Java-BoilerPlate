@@ -76,15 +76,3 @@ You should have Java (built on JDK 16 version) installed on your machine.
 ## License
 
 Distributed under the MIT License. See `LICENSE.txt` for more information.
-
-<p align="right">(<a href="#top">back to top</a>)</p>
-
-
-<!-- CONTACT -->
-## Contact
-
-Abhay Bharti - [@abhaybharti](https://twitter.com/abhaybharti) - abhaybharti@gmail.com
-
-Project Link: [https://github.com/abhaybharti/Selenium-Java-BoilerPlate](https://github.com/abhaybharti/Selenium-Java-BoilerPlate)
-
-<p align="right">(<a href="#top">back to top</a>)</p>
